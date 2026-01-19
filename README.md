@@ -1,3 +1,7 @@
+## Warning - Deprecated
+
+This repository is now deprecated since panda3d feedstock has now full support of cross-compiled platforms such as macOS-arm64 and linux-aarch64. All actions are disabled and packages on [Prefix.dev channel `panda3d-forge`](https://prefix.dev/channels/panda3d-forge) will be deleted soon.
+
 ## About
 
 CI generating conda packages for [panda3d](https://github.com/panda3d/panda3d).
